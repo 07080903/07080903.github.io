@@ -13,7 +13,7 @@ body {
   min-height: 100vh;
   min-height: 100dvh;
   margin: 0;
-  background: #fff;
+  background: #000;
   color: #000;
   font: 16px/1.6 Arial, Helvetica, sans-serif;
 }
@@ -24,7 +24,6 @@ header {
   z-index: 1;
   display: flex;
   align-items: center;
-  margin-bottom: 2rem;
   padding: .5rem 1rem;
   background: #000;
   color: #fff;
@@ -44,10 +43,8 @@ nav a[aria-current] { font-weight: bold; }
 main {
   box-sizing: border-box;
   flex: 1 0 auto;
-  width: 100%;
-  max-width: 40rem;
-  margin: 0 auto 2rem;
-  padding: 0 1rem;
+  padding: 2rem max(1rem, calc((100% - 38rem) / 2));
+  background: #fff;
 }
 
 footer {
@@ -59,15 +56,30 @@ footer {
   font-size: .875rem;
 }
 footer p { grid-column: 2; margin: 0; }
-footer a { grid-column: 3; justify-self: end; margin-right: .75rem; }
+footer button {
+  grid-column: 3;
+  justify-self: end;
+  margin: 0 .75rem 0 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #fff;
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
 
 h1 { line-height: 1.2; margin: 0 0 .75rem; }
 
 a, a:visited { color: #0645ad; }
-header a, header a:visited, footer a, footer a:visited { color: #fff; }
+header a, header a:visited { color: #fff; }
 
 img { display: block; max-width: 100%; height: auto; margin: 0 0 1rem; }
 .site-name img { margin: 0; }
+
+@media (hover: none) {
+  html { overscroll-behavior: none; }
+}
 
 @media (max-width: 40rem) {
   header { flex-direction: column; align-items: flex-start; }
