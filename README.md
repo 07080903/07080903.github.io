@@ -40,7 +40,7 @@ Custom domain: add a `CNAME` file containing the domain.
 ## Preview locally (optional)
 
 ```
-docker compose up
+docker compose up --build
 ```
 
 Then open http://localhost:4000
