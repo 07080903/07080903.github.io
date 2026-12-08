@@ -4,6 +4,7 @@ html {
   background: #000;
   color: #000;
   scrollbar-color: #666 #000;
+  scroll-behavior: smooth;
 }
 
 body {
